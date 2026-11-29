@@ -64,7 +64,7 @@
   },
   "dependencies": {
     "@sapphire/iana-mime-types": "^1.32.0",
-    "@sapphire/pieces": "^4.4.1",
+    "@sapphire/pieces": "^5.0.1",
     "@vladfrangu/async_event_emitter": "^2.4.7",
     "cookie-es": "^3.1.1",
     "tldts": "^7.4.19",
