@@ -162,6 +162,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@sapphire/pieces': ^5.0.1
+
 importers:
 
   .:
@@ -2201,10 +2204,6 @@ packages:
   '@sapphire/iana-mime-types@1.32.0':
     resolution: {integrity: sha512-IsE67KwQTqv+XY0ScRXFueZ/kc5+vWCu42+JZM+PN/Bbsmu5874MHvjVqGI8ya95AbiMbU9c1CdeAR7/XXoKZw==}
     engines: {node: '>=v20'}
-
-  '@sapphire/pieces@4.4.1':
-    resolution: {integrity: sha512-2v49P++RzHGb23bdjSa9u7flkdvhrq94IUO9PneY538TILN5QiMxfaXVK+pDR2YR7jpQYBy9APwtFDes2Svykg==}
-    engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
 
   '@sapphire/pieces@5.0.1':
     resolution: {integrity: sha512-1trHwNMjWcWk156SLhsNAzmQMCXd+K+TWMAlt8tlvWxgklMCESW4AiCJ1ytQzFsIUdUUYaEmsXp678DBJrDQAw==}
@@ -6419,12 +6418,6 @@ snapshots:
 
   '@sapphire/iana-mime-types@1.32.0': {}
 
-  '@sapphire/pieces@4.4.1':
-    dependencies:
-      '@discordjs/collection': 2.1.1
-      '@sapphire/utilities': 3.18.3
-      tslib: 2.8.1
-
   '@sapphire/pieces@5.0.1':
     dependencies:
       '@discordjs/collection': 2.1.1
@@ -6717,7 +6710,7 @@ snapshots:
       '@discordjs/collection': 2.1.1
       '@discordjs/rest': 2.6.3
       '@discordjs/util': 1.2.0
-      '@sapphire/pieces': 4.4.1
+      '@sapphire/pieces': 5.0.1
       '@sapphire/result': 2.8.0
       '@sapphire/utilities': 3.18.3
       '@vladfrangu/async_event_emitter': 2.4.7

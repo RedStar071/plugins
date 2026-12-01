@@ -12,3 +12,8 @@ minimumReleaseAgeExclude:
   - "@wolfstar/nitro-server@0.2.5 || 0.2.9"
   - "@wolfstar/schema@0.9.0"
   - "@wolfstar/vite-server@0.4.4"
+# @wolfstar/http-framework still declares @sapphire/pieces ^4 until its own bump ships
+# (wolfstar-project/stars-components#403); two copies split the module augmentations of `Container`.
+# Remove once the published framework depends on ^5.
+overrides:
+  "@sapphire/pieces": "^5.0.1"
