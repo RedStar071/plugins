@@ -162,6 +162,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@sapphire/pieces': ^5.0.1
+
 importers:
 
   .:
@@ -263,8 +266,8 @@ importers:
         specifier: ^1.32.0
         version: 1.32.0
       '@sapphire/pieces':
-        specifier: ^4.4.1
-        version: 4.4.1
+        specifier: ^5.0.1
+        version: 5.0.1
       '@vladfrangu/async_event_emitter':
         specifier: ^2.4.7
         version: 2.4.7
@@ -298,8 +301,8 @@ importers:
         version: link:../plugin-cache
     devDependencies:
       '@sapphire/pieces':
-        specifier: ^4.4.1
-        version: 4.4.1
+        specifier: ^5.0.1
+        version: 5.0.1
       '@wolfstar/http-framework':
         specifier: ^6.5.1
         version: 6.5.1(acorn@8.19.0)(magicast@0.5.5)(oxc-parser@0.155.0)(rolldown@1.2.16)(tsdown@0.23.4(@arethetypeswrong/core@0.18.5)(oxc-resolver@11.24.2)(publint@0.3.25)(typescript@7.0.2)(unrun@0.3.1))(typescript@7.0.2)(vite@8.3.3(@types/node@22.15.21)(jiti@2.7.0)(yaml@2.9.1))
@@ -353,8 +356,8 @@ importers:
         specifier: ^2.0.4
         version: 2.0.4
       '@sapphire/pieces':
-        specifier: ^4.4.1
-        version: 4.4.1
+        specifier: ^5.0.1
+        version: 5.0.1
       '@wolfstar/plugin-cache':
         specifier: workspace:^
         version: link:../plugin-cache
@@ -378,8 +381,8 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1
       '@sapphire/pieces':
-        specifier: ^4.4.1
-        version: 4.4.1
+        specifier: ^5.0.1
+        version: 5.0.1
       '@sapphire/result':
         specifier: ^2.8.0
         version: 2.8.0
@@ -495,8 +498,8 @@ importers:
         specifier: ^0.0.2
         version: 0.0.2(@nuxt/kit@3.21.11(magicast@0.5.5))(@nuxt/schema@3.21.11)(rolldown@1.2.16)(vite@8.3.3(@types/node@22.15.21)(jiti@2.7.0)(yaml@2.9.1))
       '@sapphire/pieces':
-        specifier: ^4.4.1
-        version: 4.4.1
+        specifier: ^5.0.1
+        version: 5.0.1
       '@wolfstar/http-framework':
         specifier: ^6.5.1
         version: 6.5.1(acorn@8.19.0)(magicast@0.5.5)(oxc-parser@0.155.0)(rolldown@1.2.16)(tsdown@0.23.4(@arethetypeswrong/core@0.18.5)(oxc-resolver@11.24.2)(publint@0.3.25)(typescript@7.0.2)(unrun@0.3.1))(typescript@7.0.2)(vite@8.3.3(@types/node@22.15.21)(jiti@2.7.0)(yaml@2.9.1))
@@ -2202,8 +2205,8 @@ packages:
     resolution: {integrity: sha512-IsE67KwQTqv+XY0ScRXFueZ/kc5+vWCu42+JZM+PN/Bbsmu5874MHvjVqGI8ya95AbiMbU9c1CdeAR7/XXoKZw==}
     engines: {node: '>=v20'}
 
-  '@sapphire/pieces@4.4.1':
-    resolution: {integrity: sha512-2v49P++RzHGb23bdjSa9u7flkdvhrq94IUO9PneY538TILN5QiMxfaXVK+pDR2YR7jpQYBy9APwtFDes2Svykg==}
+  '@sapphire/pieces@5.0.1':
+    resolution: {integrity: sha512-1trHwNMjWcWk156SLhsNAzmQMCXd+K+TWMAlt8tlvWxgklMCESW4AiCJ1ytQzFsIUdUUYaEmsXp678DBJrDQAw==}
     engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
 
   '@sapphire/result@2.8.0':
@@ -4808,18 +4811,22 @@ packages:
   yuku-ast@0.19.0:
     resolution: {integrity: sha512-PyCsiScaelhxBGzL8dyeJkLqvRZycoh78R31Vrt/WqYrm0hMFoKwIw/X7Dx5mBKLWAMlV9I9HEyBOHnj2gZVyw==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-codegen@0.19.0:
     resolution: {integrity: sha512-uymAKHjDuaP4BEpkXC/BSLz4DUEF5oArZ5AuD3888nb2miChjWSgpPdojEJxm3pjpXkgUaCRJQyNAbnMN33wHg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-core@0.19.0:
     resolution: {integrity: sha512-kYK9e1XdfirNhkipzW0wmMcSWcVF/CWnuugodfVYRCUwvoBefweL9HzB96OiKEhsx78V5WbUxbJqlizMX869Qg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-parser@0.19.0:
     resolution: {integrity: sha512-XrBh9ZiQK5mJVRxZBAvD6LwRyAYrK3MFtH3+onyuxFL5hFD44EC3QOmIC1FjTj6H2MMwq46/NAI+NZxLZPZgxg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   zod@4.6.5:
     resolution: {integrity: sha512-v5l/aFXZQeai4awLbOpSoHecE9UiMrnfx75tEXLjNonXVARxQ5mOeipTjROUchszUNCqnE+hqAMujRsRHsut2Q==}
@@ -6416,11 +6423,10 @@ snapshots:
 
   '@sapphire/iana-mime-types@1.32.0': {}
 
-  '@sapphire/pieces@4.4.1':
+  '@sapphire/pieces@5.0.1':
     dependencies:
       '@discordjs/collection': 2.1.1
       '@sapphire/utilities': 3.18.3
-      tslib: 2.8.1
 
   '@sapphire/result@2.8.0': {}
 
@@ -6711,7 +6717,7 @@ snapshots:
       '@discordjs/collection': 2.1.1
       '@discordjs/rest': 2.6.3
       '@discordjs/util': 1.2.0
-      '@sapphire/pieces': 4.4.1
+      '@sapphire/pieces': 5.0.1
       '@sapphire/result': 2.8.0
       '@sapphire/utilities': 3.18.3
       '@vladfrangu/async_event_emitter': 2.4.7

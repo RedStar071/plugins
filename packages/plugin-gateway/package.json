@@ -64,7 +64,7 @@
     "@discordjs/rest": "^2.6.3",
     "@discordjs/structures": "1.0.0-pr-11602.1789066132-275cd4b42",
     "@discordjs/ws": "^2.0.4",
-    "@sapphire/pieces": "^4.4.1",
+    "@sapphire/pieces": "^5.0.1",
     "@wolfstar/plugin-cache": "workspace:^",
     "discord-api-types": "^0.38.33"
   },

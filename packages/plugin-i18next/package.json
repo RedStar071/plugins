@@ -68,7 +68,7 @@
   },
   "dependencies": {
     "@discordjs/collection": "^2.1.1",
-    "@sapphire/pieces": "^4.4.1",
+    "@sapphire/pieces": "^5.0.1",
     "@sapphire/result": "^2.8.0",
     "@sapphire/utilities": "^4.0.0",
     "@wolfstar/i18next-backend": "^2.0.12",
