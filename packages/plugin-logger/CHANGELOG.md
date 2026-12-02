@@ -1,5 +1,11 @@
 # @wolfstar/plugin-logger
 
+## 0.6.3
+
+### Patch Changes
+
+- [#281](https://github.com/wolfstar-project/plugins/pull/281) [`14118e6`](https://github.com/wolfstar-project/plugins/commit/14118e6fe15102791bcc46c6c165944dfcde2dae) - fix(deps): update all non-major dependencies Thanks [@renovate](https://github.com/apps/renovate)!
+
 ## 0.6.2
 
 ### Patch Changes

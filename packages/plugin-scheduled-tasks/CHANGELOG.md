@@ -1,5 +1,13 @@
 # @wolfstar/plugin-scheduled-tasks
 
+## 0.5.1
+
+### Patch Changes
+
+- [#281](https://github.com/wolfstar-project/plugins/pull/281) [`14118e6`](https://github.com/wolfstar-project/plugins/commit/14118e6fe15102791bcc46c6c165944dfcde2dae) - fix(deps): update all non-major dependencies Thanks [@renovate](https://github.com/apps/renovate)!
+
+- [#297](https://github.com/wolfstar-project/plugins/pull/297) [`a2a9bb2`](https://github.com/wolfstar-project/plugins/commit/a2a9bb248fb0fc596b4c1194fb740c78841aa608) - fix(deps): update dependency @sapphire/stopwatch to v2 Thanks [@renovate](https://github.com/apps/renovate)!
+
 ## 0.5.0
 
 ### Minor Changes
