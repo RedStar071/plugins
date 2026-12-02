@@ -61,12 +61,12 @@
   },
   "dependencies": {
     "@sapphire/stopwatch": "^1.5.4",
-    "bullmq": "^6.7.0"
+    "bullmq": "^6.7.10"
   },
   "devDependencies": {
     "@redstardev/unplugin-version-injector": "^0.0.2",
     "@sapphire/pieces": "^5.0.1",
-    "@wolfstar/http-framework": "^6.5.1",
+    "@wolfstar/http-framework": "^6.6.0",
     "@wolfstar/kit": "^0.3.1",
     "@wolfstar/schema": "^0.12.0"
   },
