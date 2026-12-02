@@ -1,5 +1,11 @@
 # @wolfstar/plugin-sharder
 
+## 0.6.0
+
+### Minor Changes
+
+- [#306](https://github.com/wolfstar-project/plugins/pull/306) [`b29acf2`](https://github.com/wolfstar-project/plugins/commit/b29acf246f18cec55a510f14594c45eeed7f0b6b) - feat!: require Node.js 24 or newer (`engines.node` is now `>=24`) in the packages that depend on `@sapphire/*`. Node.js 22 is no longer supported by these packages.
+
 ## 0.5.0
 
 ### Minor Changes
