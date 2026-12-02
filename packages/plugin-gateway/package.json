@@ -69,7 +69,7 @@
     "discord-api-types": "^0.38.33"
   },
   "devDependencies": {
-    "@wolfstar/http-framework": "^6.5.1",
+    "@wolfstar/http-framework": "^6.6.0",
     "@wolfstar/kit": "^0.3.1",
     "@wolfstar/schema": "^0.12.0"
   },
