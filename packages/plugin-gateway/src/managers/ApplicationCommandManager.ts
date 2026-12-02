@@ -1,5 +1,4 @@
 import { Collection } from "@discordjs/collection";
-import { makeURLSearchParams } from "@discordjs/rest";
 import {
   Routes,
   type APIApplicationCommand,
@@ -146,22 +145,15 @@ export class ApplicationCommandManager extends BaseManager {
   }: FetchApplicationCommandOptions = {}): Promise<Collection<string, ApplicationCommand>> {
     const applicationId = this.client.application.id;
     const guild = this.guildId ?? guildId;
-    let commands: APIApplicationCommand[];
-    if (locale) {
-      // The API of `@discordjs/core` takes no headers.
-      commands = (await this.client.rest.get(this.commandPath({ guildId }), {
-        headers: { "X-Discord-Locale": locale },
-        query: makeURLSearchParams({ with_localizations: withLocalizations }),
-      })) as APIApplicationCommand[];
-    } else {
-      const query = { with_localizations: withLocalizations };
-      commands = (await (guild
-        ? this.client.api.applicationCommands.getGuildCommands(applicationId, guild, query)
-        : this.client.api.applicationCommands.getGlobalCommands(
-            applicationId,
-            query,
-          ))) as APIApplicationCommand[];
-    }
+    const query = { with_localizations: withLocalizations };
+    const options = { locale: locale as Locale | undefined };
+    const commands = (await (guild
+      ? this.client.api.applicationCommands.getGuildCommands(applicationId, guild, query, options)
+      : this.client.api.applicationCommands.getGlobalCommands(
+          applicationId,
+          query,
+          options,
+        ))) as APIApplicationCommand[];
 
     return this.#collect(commands, guild);
   }

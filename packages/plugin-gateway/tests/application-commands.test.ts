@@ -508,6 +508,7 @@ describe("ApplicationCommandManager", () => {
     const commands = await client.application.commands.fetch();
 
     expect(get).toHaveBeenCalledWith(Routes.applicationCommands(clientId), {
+      headers: {},
       query: expect.any(URLSearchParams),
       signal: undefined,
     });
