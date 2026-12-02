@@ -17,7 +17,7 @@ concurrency:
 jobs:
   docs:
     name: Documentation
-    uses: wolfstar-project/.github/.github/workflows/reusable-documentation.yml@cd58f5eaf07470626efbae72b9a513167e76018b # main
+    uses: wolfstar-project/.github/.github/workflows/reusable-documentation.yml@ce986f2a51f868fc0733cdbc866d78ec2f1b13b4 # main
     with:
       project-name: plugins
       # See scripts/generate-docs.mjs: typedoc doesn't support this repo's typescript@7.0.2 yet,
