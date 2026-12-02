@@ -1,5 +1,11 @@
 # @wolfstar/plugin-subcommands-advanced
 
+## 3.0.3
+
+### Patch Changes
+
+- [#307](https://github.com/wolfstar-project/plugins/pull/307) [`97f3ffc`](https://github.com/wolfstar-project/plugins/commit/97f3ffcd91e229f0e3d3ff145899406ee46ba2e2) - fix(deps): update all non-major dependencies
+
 ## 3.0.2
 
 ### Patch Changes

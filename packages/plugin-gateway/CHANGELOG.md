@@ -1,5 +1,17 @@
 # @wolfstar/plugin-gateway
 
+## 0.17.1
+
+### Patch Changes
+
+- [#307](https://github.com/wolfstar-project/plugins/pull/307) [`97f3ffc`](https://github.com/wolfstar-project/plugins/commit/97f3ffcd91e229f0e3d3ff145899406ee46ba2e2) - fix(deps): update all non-major dependencies
+
+- [#302](https://github.com/wolfstar-project/plugins/pull/302) [`37abb99`](https://github.com/wolfstar-project/plugins/commit/37abb99a6960873866072f8676462b4636efc09a) - fix(deps): update dependency @sapphire/pieces to v5 Thanks [@renovate](https://github.com/apps/renovate)!
+
+- [#307](https://github.com/wolfstar-project/plugins/pull/307) [`97f3ffc`](https://github.com/wolfstar-project/plugins/commit/97f3ffcd91e229f0e3d3ff145899406ee46ba2e2) - `ApplicationCommandManager#fetch` asks `@discordjs/core` for a localized list of commands through its `locale` option (new in `@discordjs/core` 2.7) instead of sending the `X-Discord-Locale` header through `rest.get` itself.
+- Updated dependencies [[`97f3ffc`](https://github.com/wolfstar-project/plugins/commit/97f3ffcd91e229f0e3d3ff145899406ee46ba2e2)]:
+  - @wolfstar/plugin-cache@0.9.2
+
 ## 0.17.0
 
 ### Minor Changes

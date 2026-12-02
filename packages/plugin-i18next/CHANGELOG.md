@@ -1,5 +1,23 @@
 # @wolfstar/plugin-i18next
 
+## 4.0.0
+
+### Major Changes
+
+- [#306](https://github.com/wolfstar-project/plugins/pull/306) [`b29acf2`](https://github.com/wolfstar-project/plugins/commit/b29acf246f18cec55a510f14594c45eeed7f0b6b) - feat!: require Node.js 24 or newer (`engines.node` is now `>=24`) in the packages that depend on `@sapphire/*`. Node.js 22 is no longer supported by these packages.
+
+### Minor Changes
+
+- [#307](https://github.com/wolfstar-project/plugins/pull/307) [`97f3ffc`](https://github.com/wolfstar-project/plugins/commit/97f3ffcd91e229f0e3d3ff145899406ee46ba2e2) - Update `i18next` to v27. The handler already sets `fallbackLng`, turns `escapeValue` off and registers its backend on the default instance, so its own code needs no change, but the defaults of i18next 27 apply to every application that does not override them through the `i18next` option: an empty translation falls back to the fallback language, the default or the key (`returnEmptyString: false`), a language code without a region such as `EN` is lower-cased to `en`, and `t()` types require the interpolation options of a string with `{{variables}}` (`strictInterpolationChecks`). Set `returnEmptyString: true` or `cleanCode: false` in the `i18next` option, or `strictInterpolationChecks: false` in `CustomTypeOptions`, to keep the old behavior. See the [i18next migration guide](https://www.i18next.com/misc/migration-guide#v26.x.x-to-v27.0.0).
+
+### Patch Changes
+
+- [#307](https://github.com/wolfstar-project/plugins/pull/307) [`97f3ffc`](https://github.com/wolfstar-project/plugins/commit/97f3ffcd91e229f0e3d3ff145899406ee46ba2e2) - fix(deps): update all non-major dependencies
+
+- [#298](https://github.com/wolfstar-project/plugins/pull/298) [`e4f803b`](https://github.com/wolfstar-project/plugins/commit/e4f803b245662738d80ff662e63d2cb857378ae1) - fix(deps): update dependency @sapphire/utilities to v4 Thanks [@renovate](https://github.com/apps/renovate)!
+
+- [#302](https://github.com/wolfstar-project/plugins/pull/302) [`37abb99`](https://github.com/wolfstar-project/plugins/commit/37abb99a6960873866072f8676462b4636efc09a) - fix(deps): update dependency @sapphire/pieces to v5 Thanks [@renovate](https://github.com/apps/renovate)!
+
 ## 3.0.1
 
 ### Patch Changes
