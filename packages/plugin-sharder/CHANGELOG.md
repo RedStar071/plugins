@@ -1,5 +1,11 @@
 # @wolfstar/plugin-sharder
 
+## 0.6.1
+
+### Patch Changes
+
+- [#296](https://github.com/wolfstar-project/plugins/pull/296) [`d38a9a7`](https://github.com/wolfstar-project/plugins/commit/d38a9a7e8ab21254cf6e5e20b0a1f88859fe7bce) - fix(deps): update dependency @sapphire/result to v3 Thanks [@renovate](https://github.com/apps/renovate)!
+
 ## 0.6.0
 
 ### Minor Changes

@@ -1,5 +1,13 @@
 # @wolfstar/plugin-subcommands-advanced
 
+## 3.0.4
+
+### Patch Changes
+
+- [#281](https://github.com/wolfstar-project/plugins/pull/281) [`14118e6`](https://github.com/wolfstar-project/plugins/commit/14118e6fe15102791bcc46c6c165944dfcde2dae) - fix(deps): update all non-major dependencies Thanks [@renovate](https://github.com/apps/renovate)!
+
+- [#296](https://github.com/wolfstar-project/plugins/pull/296) [`d38a9a7`](https://github.com/wolfstar-project/plugins/commit/d38a9a7e8ab21254cf6e5e20b0a1f88859fe7bce) - fix(deps): update dependency @sapphire/result to v3 Thanks [@renovate](https://github.com/apps/renovate)!
+
 ## 3.0.3
 
 ### Patch Changes
